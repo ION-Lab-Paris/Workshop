@@ -352,9 +352,9 @@ section.band.paper{background:var(--paper);border-block:1px solid var(--line)}
 .slot.kn .ttl::before{content:"Keynote — ";font-family:var(--f-display);font-weight:800;
   letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:var(--magenta)}
 .slot.br .ttl{color:var(--faint);font-weight:400;font-style:italic}
-.glance{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:18px}
-.glance .col{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:4px 24px 14px}
-.glance .slot{grid-template-columns:104px minmax(0,1fr);gap:16px;padding:11px 0}
+.glance{margin-top:18px}
+.glance .col{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:8px 28px 12px}
+.glance .slot{grid-template-columns:104px minmax(0,1fr);gap:16px;padding-block:11px}
 .glance .slot .who{margin-top:2px}
 .glance-more{margin-top:22px}
 .daymark{font-family:var(--f-display);font-size:11.5px;font-weight:700;letter-spacing:.18em;
@@ -389,7 +389,7 @@ section.band.paper{background:var(--paper);border-block:1px solid var(--line)}
 @media (max-width:1000px){
   .cfp{grid-template-columns:1fr}
   .aside-card{position:static}
-  .keynote-grid,.g2,.contact,.venue,.glance{grid-template-columns:1fr}
+  .keynote-grid,.g2,.contact,.venue{grid-template-columns:1fr}
   .hero .wrap{grid-template-columns:1fr;gap:30px;align-items:start}
   .g3{grid-template-columns:repeat(2,1fr)}
   .sponsors,.g4{grid-template-columns:repeat(2,1fr)}
@@ -483,7 +483,6 @@ section.band.paper{background:var(--paper);border-block:1px solid var(--line)}
     </div>
     <div class="glance rv">
       <div class="col">
-        <div class="daymark">Morning</div>
         <div class="slot br"><div class="t">08:30 &ndash; 09:00</div><div><div class="ttl">Coffee and welcome</div></div></div>
         <div class="slot kn"><div class="t">09:00 &ndash; 09:45</div><div><div class="ttl">Kevin Bryan (University of Toronto)</div></div></div>
         <div class="slot"><div class="t">09:45 &ndash; 10:35</div><div><div class="ttl">Aluna Wang (HEC Paris)</div><div class="who">Scarcity as Commitment: Capacity Constraints and the Organization of AI Supply</div></div></div>
@@ -491,9 +490,6 @@ section.band.paper{background:var(--paper);border-block:1px solid var(--line)}
         <div class="slot"><div class="t">10:50 &ndash; 11:40</div><div><div class="ttl">Lindsey Raymond (MIT)</div><div class="who">AI-Assisted Programming and Labor Demand</div></div></div>
         <div class="slot"><div class="t">11:40 &ndash; 12:30</div><div><div class="ttl">Hongyuan Xia (Cornell University)</div><div class="who">Does AI Accelerate Drug Development: A Global Perspective</div></div></div>
         <div class="slot br"><div class="t">12:30 &ndash; 13:30</div><div><div class="ttl">Lunch</div></div></div>
-      </div>
-      <div class="col">
-        <div class="daymark">Afternoon</div>
         <div class="slot kn"><div class="t">13:30 &ndash; 14:15</div><div><div class="ttl">Ashesh Rambachan (MIT)</div></div></div>
         <div class="slot"><div class="t">14:15 &ndash; 15:05</div><div><div class="ttl">Francis de Véricourt (ESMT Berlin)</div><div class="who">When Should Scientists Rely on Generative AI?</div></div></div>
         <div class="slot br"><div class="t">15:05 &ndash; 15:20</div><div><div class="ttl">Coffee break</div></div></div>
